@@ -1,0 +1,1 @@
+{"best_val_dice": 0.867462694644928, "best_epoch": 28, "epochs_run": 40, "train_seconds": 176.29362607002258, "kappa_pop": 1449.246843733749, "kappa_q95": 2386.831695219472, "kappa_q50": 2032.5369977162518, "eval_seconds": 183.09055018424988, "seed": 9, "arch": "ResUNet", "arm": "chol"}

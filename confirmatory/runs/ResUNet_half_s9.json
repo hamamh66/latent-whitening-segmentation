@@ -1,0 +1,1 @@
+{"best_val_dice": 0.8734521269798279, "best_epoch": 26, "epochs_run": 38, "train_seconds": 167.62956023216248, "eval_seconds": 25.793970346450806, "seed": 9, "arch": "ResUNet", "arm": "half"}
