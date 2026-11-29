@@ -1,0 +1,1 @@
+{"best_val_dice": 0.8608014583587646, "best_epoch": 17, "epochs_run": 29, "train_seconds": 80.72716641426086, "eval_seconds": 24.258737564086914, "seed": 2, "arch": "UNet3D", "arm": "std"}
